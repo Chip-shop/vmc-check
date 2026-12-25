@@ -17,3 +17,5 @@ jobs:
         run: |
           lake env leanchecker VmcCheck
           lake env leanchecker Main
+      - name: Run self-contained smoke tests
+        run: python3 tests/smoke.py
